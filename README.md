@@ -258,33 +258,6 @@ wordpress-k8s-aws/
 
 ---
 
-## 📸 Screenshots
-
-### Cluster Nodes Ready
-![Nodes](screenshots/1-nodes-ready.png)
-
-### All Pods Running
-![Pods](screenshots/2-pods-running.png)
-
-### PV & PVC Bound
-![Storage](screenshots/3-pv-pvc-bound.png)
-
-### Services
-![Services](screenshots/4-services.png)
-
-### WordPress UI — Admin Dashboard
-![WordPress Admin](screenshots/5-wordpress-ui(1).png)
-
-### WordPress UI — Live Site
-![WordPress Site](screenshots/5-wordpress-ui(2).png)
-
-### AWS EBS Volume
-![EBS](screenshots/6-aws-ebs.png)
-
-### AWS EFS File System
-![EFS](screenshots/7-aws-efs.png)
-
----
 
 ## 👤 Author
 
