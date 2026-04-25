@@ -12,7 +12,7 @@
 
 ## 📐 Architecture
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](docs/architecture%20diagram.png)
 
 ### Flow Overview
 
@@ -63,7 +63,7 @@ Make sure the following are ready before deploying:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/wordpress-k8s-aws.git
+git clone https://github.com/yousefwaguih/wordpress-k8s-aws.git
 cd wordpress-k8s-aws
 ```
 
@@ -243,15 +243,17 @@ wordpress-k8s-aws/
 │       └── storageclass.yaml      # StorageClass — efs.csi.aws.com
 │
 ├── docs/
-│   └── architecture.png           # Full architecture diagram
+│   └── architecture diagram.png   # Full architecture diagram
 │
 └── screenshots/
-    ├── 01-nodes-ready.png
-    ├── 02-pods-running.png
-    ├── 03-pv-pvc-bound.png
-    ├── 04-services.png
-    ├── 05-wordpress-ui.png
-    └── 06-loadbalancer-dns.png
+    ├── 1-nodes-ready.png
+    ├── 2-pods-running.png
+    ├── 3-pv-pvc-bound.png
+    ├── 4-services.png
+    ├── 5-wordpress-ui(1).png
+    ├── 5-wordpress-ui(2).png
+    ├── 6-aws-ebs.png
+    └── 7-aws-efs.png
 ```
 
 ---
@@ -259,22 +261,28 @@ wordpress-k8s-aws/
 ## 📸 Screenshots
 
 ### Cluster Nodes Ready
-![Nodes](screenshots/01-nodes-ready.png)
+![Nodes](screenshots/1-nodes-ready.png)
 
 ### All Pods Running
-![Pods](screenshots/02-pods-running.png)
+![Pods](screenshots/2-pods-running.png)
 
 ### PV & PVC Bound
-![Storage](screenshots/03-pv-pvc-bound.png)
+![Storage](screenshots/3-pv-pvc-bound.png)
 
-### Services & LoadBalancer
-![Services](screenshots/04-services.png)
+### Services
+![Services](screenshots/4-services.png)
 
-### WordPress UI Live
-![WordPress](screenshots/05-wordpress-ui.png)
+### WordPress UI — Admin Dashboard
+![WordPress Admin](screenshots/5-wordpress-ui(1).png)
 
-### LoadBalancer DNS
-![LB](screenshots/06-loadbalancer-dns.png)
+### WordPress UI — Live Site
+![WordPress Site](screenshots/5-wordpress-ui(2).png)
+
+### AWS EBS Volume
+![EBS](screenshots/6-aws-ebs.png)
+
+### AWS EFS File System
+![EFS](screenshots/7-aws-efs.png)
 
 ---
 
@@ -283,7 +291,7 @@ wordpress-k8s-aws/
 **Yousef Waguih Hosny**  
 *DevOps & Cloud Engineer*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/<your-username>)
+[![GitHub](https://img.shields.io/badge/GitHub-yousefwaguih-181717?style=flat-square&logo=github)](https://github.com/yousefwaguih)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/<your-linkedin>)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:<your-email>)
 
